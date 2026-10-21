@@ -195,3 +195,11 @@ dnf search packagename
 yum update -y
 #Install package and skip broken:
 yum install -y --skip-broken
+
+#Expand Unraid Disk size:
+1. Shut down the VM
+2. Back up the VM
+3. Click the VM within the Unraid UI and update the disk capacity
+4. Start the VM
+5. sudo growpart /dev/vda 3
+6. sudo resize2fs /dev/vda3
